@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Triple Espresso</title>
+    <link rel="stylesheet" href="./styles/normalize.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="./images/logo_coffeeshop_dark.svg"
+        alt="Triple Espresso"
+      />
+      <nav class="nav">
+        <nav>
+          <ul class="nav-links">
+            <li><a href="reservation">Reservar una mesa</a></li>
+            <li><a href="contacts">Contactos</a></li>
+          </ul>
+        </nav>
+      </nav>
+      <h1 class="header-title">
+        <span class="span-accent">Café de especialidad </span>en Triple Peaks
+      </h1>
+      <p class="header-description">
+        ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos café
+        para darte energía y motivar tu creatividad.
+      </p>
+      <img
+        class="header-image"
+        src="./images/inside_coffee_shop.png"
+        alt="Coffee logo"
+      />
+      <div class="header-info">
+        <div class="header-hours">
+          <p class="info-text">Horario:</p>
+          <p class="info-text">Lunes a Viernes (de 10:00h a 19:00h)</p>
+          <p class="info-text">Sábados y Domingos (de 11:00h a 18:00h)</p>
+        </div>
+        <div>
+          <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
+        </div>
+      </div>
+    </header>
+    <main class="content">
+      <section class="reservation">
+        <h1 class="reservation__title">Reservar una mesa</h1>
+        <form class="form">
+          <form class="reservation__form form" method="post">
+            <label class="form__label" for="name">Nombre *</label>
+            <input
+              type="text"
+              id="name"
+              class="form__input"
+              name="name"
+              required
+              placeholder="Nombre"
+            />
+            <div>
+              <label class="form__label" for="comensales"
+                >Numero de comensales *</label
+              >
+              <input
+                type="number"
+                id="comensales"
+                class="form__input"
+                name="comensales"
+                min="1"
+                max="8"
+                required
+                placeholder="1-8"
+              />
+            </div>
+            <div>
+              <label class="form__label" for="date">Fecha y hora *</label>
+              <input
+                type="date"
+                id="date"
+                class="form__input"
+                name="date"
+                required
+              />
+            </div>
+            <div>
+              <label class="form__label" for="email"
+                >Tu correo electrónico *</label
+              >
+              <input
+                type="email"
+                id="email"
+                class="form__input"
+                name="email"
+                required
+                placeholder="Tu correo electrónico"
+              />
+            </div>
+            <div>
+              <button class="button" type="submit">Reservar una mesa</button>
+              <label for="terms" class="terms-label">
+                <div class="form__checkbox">
+                  <input
+                    type="checkbox"
+                    id="terms"
+                    class="form__checkbox-input"
+                    required
+                  />
+                  Acepto los términos de uso
+                </div>
+              </label>
+            </div>
+          </form>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__section">
+        <img
+          class="footer__logo"
+          src="./images/logo_coffeeshop_light.svg"
+          alt="Triple Espresso Logo"
+        />
+        <div class="social__links">
+          <p class="footer__text-redes">Redes sociales</p>
+          <ul type="none">
+            <li class="social__links-item">
+              <img src="./images/facebook_white.svg" alt="Facebook" /><a
+                href="#"
+                >Facebook</a
+              >
+            </li>
+            <br> 
+            <li class="social__links-item">
+              <img src="./images/instagram_white.svg" alt="Instagram" /><a
+                href="#"
+                >Instagram</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__text-nombre">© 2026 Hector Cabello.</p>
+      <div class="footer__circulo" type="border-radius"></div>
+    </footer>
+  </body>
+</html>
